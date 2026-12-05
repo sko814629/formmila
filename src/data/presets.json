@@ -1,0 +1,383 @@
+{
+  "siteConfig": {
+    "name": "FormMitra",
+    "tagline": "Sarkari Form ke liye Photo, Signature aur PDF Tools",
+    "siteUrl": "https://formmitra.pages.dev",
+    "examPracticeUrl": "https://exampractice.in",
+    "instagramHandle": "@sk783751",
+    "contactEmail": "contact@formmitra.in",
+    "lastUpdated": "2026-12-05"
+  },
+  "exams": [
+    {
+      "id": "rrb-ntpc",
+      "slug": "rrb-ntpc-photo-size",
+      "name": "RRB NTPC",
+      "fullName": "Railway Recruitment Board (RRB NTPC)",
+      "category": "RRB",
+      "popular": true,
+      "searchKeywords": ["rrb ntpc", "railway", "ntpc photo size", "rrb signature size"],
+      "seoTitle": "RRB NTPC Photo Size, Signature Size aur Document Preset Online (Free)",
+      "seoDescription": "RRB NTPC form ke liye photo 20-50 KB (35x45 mm) aur signature 10-40 KB me resize karein. Bina login, bilkul free aur safe — photo aapke phone me hi rehti hai.",
+      "quickAnswer": "RRB NTPC form ke liye passport photo 3.5 x 4.5 cm (35 x 45 mm / 320 x 240 px ya 300 DPI) aur 20 KB se 50 KB ke beech JPEG format me hona chahiye. Signature safed kagaz par black/blue ink se 10 KB se 40 KB ke beech hona chahiye.",
+      "notificationNote": "Har RRB CEN notification me photo/signature niyam update ho sakte hain. Final submit se pehle official CEN PDF zaroor check karein.",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "widthCm": 3.5,
+        "heightCm": 4.5,
+        "minKb": 20,
+        "maxKb": 50,
+        "targetKb": 38,
+        "format": "image/jpeg",
+        "background": "Plain White / Light",
+        "notes": "Chehra saaf dikhna chahiye, bina chashme (ya clear) aur bina cap ke. 12 recent passport photos paas rakhein."
+      },
+      "signature": {
+        "widthPx": 500,
+        "heightPx": 200,
+        "widthCm": 5.0,
+        "heightCm": 2.0,
+        "minKb": 10,
+        "maxKb": 40,
+        "targetKb": 25,
+        "format": "image/jpeg",
+        "background": "White paper, Black/Blue ink",
+        "notes": "Signature CAPITAL LETTERS me na karein. Running handwriting me safed paper par karein."
+      },
+      "documentPdf": {
+        "maxKb": 500,
+        "notes": "SC/ST certificate ya scribe documents PDF format me upload karne hote hain."
+      },
+      "ageLimit": {
+        "defaultCutoffDate": "2026-07-01",
+        "minAge": 18,
+        "maxAge": 33,
+        "notes": "Graduate level posts ke liye aam taur par 18-33 saal (Under Graduate: 18-30 saal). Category relaxation alag se lagu hota hai."
+      },
+      "faqs": [
+        {
+          "q": "RRB NTPC me photo kitne KB ki honi chahiye?",
+          "a": "Aam taur par RRB NTPC me color passport photo 20 KB se 50 KB (kuch notifications me 30-70 KB) ke beech JPEG format me maangi jaati hai. Aap tool me preset use karke exact KB set kar sakte hain."
+        },
+        {
+          "q": "Kya RRB NTPC photo par naam aur date likhna zaroori hai?",
+          "a": "Kuch Railway recruitment notifications me photo ke neeche naam aur date mangi jaati hai aur kuch me plain white background photo chalti hai. Official notification check karein; agar zaroori ho to hamara Photo with Name & Date tool use karein."
+        },
+        {
+          "q": "RRB NTPC signature capital letters me kyun reject hota hai?",
+          "a": "Railway board ke niyam ke anusaar signature running handwriting me hona chahiye. Block ya capital letters me kiya gaya signature invalid mana jaata hai."
+        },
+        {
+          "q": "Kya meri photo FormMitra ke server par save hoti hai?",
+          "a": "Bilkul nahi. Aapki photo aur signature 100% aapke phone ya computer ke browser me hi resize hoti hai."
+        }
+      ]
+    },
+    {
+      "id": "ssc-cgl-chsl",
+      "slug": "ssc-photo-size",
+      "name": "SSC (CGL / CHSL / MTS)",
+      "fullName": "Staff Selection Commission (SSC CGL, CHSL, MTS, GD)",
+      "category": "SSC",
+      "popular": true,
+      "searchKeywords": ["ssc", "ssc photo size", "ssc cgl", "ssc chsl", "ssc 20 kb", "ssc signature"],
+      "seoTitle": "SSC Photo Size (20-50 KB) aur Signature Resizer Online Free",
+      "seoDescription": "SSC CGL, CHSL, MTS aur GD form ke liye photo 20-50 KB (3.5x4.5 cm) aur signature 10-20 KB me turant resize karein. Free mobile-first tool.",
+      "quickAnswer": "SSC forms (CGL, CHSL, MTS, GD) me photo 3.5 cm x 4.5 cm aur 20 KB se 50 KB ke beech JPEG format me lagti hai. Signature 4.0 cm x 2.0 cm aur 10 KB se 20 KB ke beech maanga jaata hai.",
+      "notificationNote": "SSC ke naye OTR portal par live photo capture ke saath kuch exams me upload option bhi rehta hai. Hamesha latest SSC notice check karein.",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "widthCm": 3.5,
+        "heightCm": 4.5,
+        "minKb": 20,
+        "maxKb": 50,
+        "targetKb": 35,
+        "format": "image/jpeg",
+        "background": "Plain Light / White",
+        "notes": "Photo blur nahi honi chahiye, dono kaan saaf dikhne chahiye aur chashma/cap nahi hona chahiye."
+      },
+      "signature": {
+        "widthPx": 472,
+        "heightPx": 236,
+        "widthCm": 4.0,
+        "heightCm": 2.0,
+        "minKb": 10,
+        "maxKb": 20,
+        "targetKb": 16,
+        "format": "image/jpeg",
+        "background": "White paper, Black/Blue pen",
+        "notes": "SSC signature 10-20 KB ke beech hona chahiye, nahi to portal upload reject kar deta hai."
+      },
+      "documentPdf": {
+        "maxKb": 200,
+        "notes": "Document verification ya supporting certificates ke liye PDF 200 KB se kam rakhein."
+      },
+      "ageLimit": {
+        "defaultCutoffDate": "2026-08-01",
+        "minAge": 18,
+        "maxAge": 30,
+        "notes": "SSC CGL / CHSL me post ke hisab se 18-27 ya 18-30 saal umar maangi jaati hai (OBC +3, SC/ST +5 saal)."
+      },
+      "faqs": [
+        {
+          "q": "SSC form ke liye photo 20 KB se 50 KB me kaise karein?",
+          "a": "Upar diye Photo Resizer me apni photo upload karein, SSC preset chunein aur Download karein button dabayein. Tool khud photo ko 3.5x4.5 cm aur 20-50 KB ke beech set kar dega."
+        },
+        {
+          "q": "SSC signature 10 se 20 KB ke beech kaise resize karein?",
+          "a": "Signature Resizer tool me safed kagaz par kiye signature ki photo upload karein. White Background Cleanup on karne se kagaz bilkul saaf safed ho jayega aur size 10-20 KB ke beech ban jayega."
+        },
+        {
+          "q": "Kya SSC GD photo par date likhna zaroori hota hai?",
+          "a": "Kuch SSC notifications me photo par date of photo maangi jaati hai. Agar notice me likha ho to hamara 'Photo with Name & Date' tool use karein."
+        }
+      ]
+    },
+    {
+      "id": "upsc-cse",
+      "slug": "upsc-photo-size",
+      "name": "UPSC (IAS / NDA / CDS)",
+      "fullName": "Union Public Service Commission (UPSC OTR / CSE / NDA / CDS)",
+      "category": "UPSC",
+      "popular": true,
+      "searchKeywords": ["upsc", "upsc photo size", "ias form photo", "upsc signature", "nda photo size"],
+      "seoTitle": "UPSC Photo Size, Name & Date Photo aur Signature Resizer",
+      "seoDescription": "UPSC CSE, NDA, CDS aur OTR ke liye photo 20-300 KB (350x350 to 1000x1000 px), Name-Date strip aur signature resize karein bilkul free.",
+      "quickAnswer": "UPSC OTR / CSE ke liye photo 20 KB se 300 KB ke beech (minimum 350x350 px, max 1000x1000 px) JPG format me chahiye. Naye niyam ke anusaar photo par Candidate ka Naam aur Photo ki Date likhi hona zaroori ho sakti hai.",
+      "notificationNote": "UPSC ne recent notifications me photo ke neeche naam aur date likhna mandatory kiya hai. Latest UPSC notification PDF zaroor dekhein.",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "widthCm": 3.5,
+        "heightCm": 3.5,
+        "minKb": 20,
+        "maxKb": 300,
+        "targetKb": 80,
+        "format": "image/jpeg",
+        "background": "Plain White",
+        "notes": "Chehra photo ka 3/4 hissa ghere. Photo ke neeche Name aur Date of Photograph likhna ho to Name & Date tool use karein."
+      },
+      "signature": {
+        "widthPx": 500,
+        "heightPx": 350,
+        "widthCm": 4.0,
+        "heightCm": 2.8,
+        "minKb": 20,
+        "maxKb": 300,
+        "targetKb": 60,
+        "format": "image/jpeg",
+        "background": "White paper, Black ink",
+        "notes": "UPSC me signature bhi 20 KB se 300 KB aur 350x350 se 1000x1000 px ke range me accept hota hai."
+      },
+      "documentPdf": {
+        "maxKb": 300,
+        "notes": "Photo ID Card (Aadhaar / PAN / Voter ID) PDF format me 20 KB se 300 KB ke beech upload hota hai."
+      },
+      "ageLimit": {
+        "defaultCutoffDate": "2026-08-01",
+        "minAge": 21,
+        "maxAge": 32,
+        "notes": "UPSC Civil Services ke liye General category me 21 se 32 saal (1 August cut-off date)."
+      },
+      "faqs": [
+        {
+          "q": "UPSC photo par naam aur date kaise likhein?",
+          "a": "FormMitra ke 'Photo with Name & Date' tool me apni photo upload karein, apna naam aur photo lene ki tareekh daalein — tool neeche safed patti par saaf aksharon me jod dega."
+        },
+        {
+          "q": "UPSC ke liye Photo ID PDF kitne KB ki honi chahiye?",
+          "a": "UPSC OTR / form me Aadhaar ya ID card ki PDF aam taur par 20 KB se 300 KB ke beech hoti hai. PDF Compressor tool se aap ise 200 KB ke andar la sakte hain."
+        },
+        {
+          "q": "UPSC photo pixel size kya rakhein?",
+          "a": "Minimum 350x350 px aur maximum 1000x1000 px ke beech. Hamara UPSC preset 550x550 px automatically set karta hai jo dono limits ke bilkul beech hai."
+        }
+      ]
+    },
+    {
+      "id": "bank-ibps-sbi",
+      "slug": "bank-exam-photo-size",
+      "name": "Bank (IBPS / SBI PO & Clerk)",
+      "fullName": "IBPS PO / Clerk, SBI PO / Clerk & RRB Bank Exams",
+      "category": "Bank",
+      "popular": true,
+      "searchKeywords": ["ibps", "sbi", "bank exam photo size", "ibps signature", "sbi clerk photo"],
+      "seoTitle": "IBPS & SBI Bank Exam Photo Size (20-50 KB) aur Signature (10-20 KB)",
+      "seoDescription": "IBPS PO, Clerk aur SBI bank forms ke liye photo 200x230 px (20-50 KB) aur signature 140x60 px (10-20 KB) me resize karein.",
+      "quickAnswer": "IBPS aur SBI bank exams me passport photo 4.5 x 3.5 cm (200 x 230 pixels preferred) aur 20 KB se 50 KB ke beech hona chahiye. Signature 140 x 60 pixels aur 10 KB se 20 KB ke beech maanga jaata hai.",
+      "notificationNote": "IBPS/SBI forms me Left Thumb Impression (20-50 KB) aur Handwritten Declaration (50-100 KB) bhi lagta hai — iske liye aap Image Compressor use kar sakte hain.",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "widthCm": 3.5,
+        "heightCm": 4.5,
+        "minKb": 20,
+        "maxKb": 50,
+        "targetKb": 35,
+        "format": "image/jpeg",
+        "background": "Light / White",
+        "notes": "IBPS portal par exact 200x230 px dimension aur 20-50 KB size sabse smooth upload hota hai."
+      },
+      "signature": {
+        "widthPx": 280,
+        "heightPx": 120,
+        "widthCm": 3.5,
+        "heightCm": 1.5,
+        "minKb": 10,
+        "maxKb": 20,
+        "targetKb": 15,
+        "format": "image/jpeg",
+        "background": "White paper, Black ink only",
+        "notes": "Bank exams me black ink se white paper par signature aur 10-20 KB size zaroori hota hai."
+      },
+      "documentPdf": {
+        "maxKb": 500,
+        "notes": "Handwritten declaration aur thumb impression ke liye hamara Image Compressor (KB) tool use karein."
+      },
+      "ageLimit": {
+        "defaultCutoffDate": "2026-08-01",
+        "minAge": 20,
+        "maxAge": 30,
+        "notes": "IBPS / SBI PO ke liye 20-30 saal aur Clerk ke liye 20-28 saal aam age limit hoti hai."
+      },
+      "faqs": [
+        {
+          "q": "IBPS PO / Clerk photo ka exact pixel size kya hai?",
+          "a": "IBPS ke official guidelines ke anusaar 200 x 230 pixels aur 20 KB se 50 KB ke beech JPEG photo best maani jaati hai."
+        },
+        {
+          "q": "Bank form ke liye handwritten declaration kitne KB ka hona chahiye?",
+          "a": "IBPS handwritten declaration aam taur par 800x400 px aur 50 KB se 100 KB ke beech hota hai. Aap Image Compressor tool me target 75 KB daal kar bana sakte hain."
+        },
+        {
+          "q": "SBI signature black ink se hi kyun chahiye?",
+          "a": "IBPS aur SBI guidelines me white paper par black ink pen se signature saaf scan hokar upload karne ko kaha jaata hai."
+        }
+      ]
+    },
+    {
+      "id": "police-constable-si",
+      "slug": "police-exam-photo-size",
+      "name": "Police (UP / State Police & SI)",
+      "fullName": "UP Police, Delhi Police, Bihar Police & State Constable / SI",
+      "category": "Police",
+      "popular": true,
+      "searchKeywords": ["up police", "police photo size", "delhi police", "constable photo size", "bihar police"],
+      "seoTitle": "Police Exam Photo Size (20-50 KB) & Signature Resizer Online",
+      "seoDescription": "UP Police, Delhi Police, Bihar Police aur State Constable/SI form ke liye photo 20-50 KB aur signature 5-20 KB me resize karein.",
+      "quickAnswer": "Police bharti forms (UP Police, Delhi Police, State Police) me passport photo 3.5 x 4.5 cm aur 20 KB se 50 KB ke beech, tatha signature 5 KB se 20 KB ke beech safed background par maanga jaata hai.",
+      "notificationNote": "Har rajya ke Police recruitment board (UPPRPB, CSBC, RPSC, MPESB) ke niyam thode alag ho sakte hain. Official notification me KB limit zaroor mila lein.",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "widthCm": 3.5,
+        "heightCm": 4.5,
+        "minKb": 20,
+        "maxKb": 50,
+        "targetKb": 35,
+        "format": "image/jpeg",
+        "background": "White / Light Grey",
+        "notes": "UP Police aur state police forms me white ya light grey plain background me clear photo chahiye."
+      },
+      "signature": {
+        "widthPx": 420,
+        "heightPx": 180,
+        "widthCm": 3.5,
+        "heightCm": 1.5,
+        "minKb": 5,
+        "maxKb": 20,
+        "targetKb": 14,
+        "format": "image/jpeg",
+        "background": "White paper, Black/Blue ink",
+        "notes": "UP Police me signature 5 KB se 20 KB ke beech aur 3.5 x 1.5 cm size me upload hota hai."
+      },
+      "documentPdf": {
+        "maxKb": 200,
+        "notes": "Caste, Domicile aur Educational certificates ke liye PDF Compressor (200 KB) tool use karein."
+      },
+      "ageLimit": {
+        "defaultCutoffDate": "2026-07-01",
+        "minAge": 18,
+        "maxAge": 25,
+        "notes": "Constable ke liye aam taur par 18-22/25 saal aur SI ke liye 21-28 saal hoti hai."
+      },
+      "faqs": [
+        {
+          "q": "UP Police Constable photo aur signature size kitna hota hai?",
+          "a": "UP Police me photo 20 KB se 50 KB aur signature 5 KB se 20 KB ke beech JPEG format me upload karna hota hai."
+        },
+        {
+          "q": "Caste aur Domicile certificate PDF 200 KB se kam kaise karein?",
+          "a": "FormMitra ke PDF Compressor tool me apna certificate PDF upload karein aur '200 KB tak' preset chunein."
+        },
+        {
+          "q": "Police form me age calculation kis date par hoti hai?",
+          "a": "Zyadatar Police bharti me 1 July cut-off date hoti hai. Age Calculator tool me apni Janm Tithi daal kar check karein."
+        }
+      ]
+    },
+    {
+      "id": "ssc-gd",
+      "slug": "ssc-gd-photo-size",
+      "name": "SSC GD Constable",
+      "fullName": "SSC GD Constable (BSF, CISF, CRPF, SSB, ITBP, AR)",
+      "category": "SSC",
+      "popular": false,
+      "searchKeywords": ["ssc gd", "ssc gd photo size", "gd constable", "ssc gd age limit"],
+      "seoTitle": "SSC GD Constable Photo Size (20-50 KB) & Age Calculator",
+      "seoDescription": "SSC GD Constable form ke liye photo 20-50 KB, Name-Date photo, signature 10-20 KB aur cut-off age calculator online free.",
+      "quickAnswer": "SSC GD Constable form ke liye photo 3.5 x 4.5 cm (20-50 KB) aur signature 4.0 x 2.0 cm (10-20 KB) JPEG format me chahiye.",
+      "notificationNote": "SSC GD notice ke anusaar agar live photo ya photo par date zaroori ho to official instruction check karein.",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "widthCm": 3.5,
+        "heightCm": 4.5,
+        "minKb": 20,
+        "maxKb": 50,
+        "targetKb": 35,
+        "format": "image/jpeg",
+        "background": "Plain Light",
+        "notes": "Bina topi aur bina chashme ke seedha dekhte hue photo upload karein."
+      },
+      "signature": {
+        "widthPx": 472,
+        "heightPx": 236,
+        "widthCm": 4.0,
+        "heightCm": 2.0,
+        "minKb": 10,
+        "maxKb": 20,
+        "targetKb": 15,
+        "format": "image/jpeg",
+        "background": "White paper, Black/Blue ink",
+        "notes": "Blurred signature form reject kar sakta hai, isliye White Background Cleanup use karein."
+      },
+      "documentPdf": {
+        "maxKb": 200,
+        "notes": "NCC ya category certificates ko 200 KB tak compress karein."
+      },
+      "ageLimit": {
+        "defaultCutoffDate": "2026-08-01",
+        "minAge": 18,
+        "maxAge": 23,
+        "notes": "SSC GD Constable ke liye General umar 18 se 23 saal hoti hai (OBC +3, SC/ST +5 saal)."
+      },
+      "faqs": [
+        {
+          "q": "SSC GD photo size kitna chahiye?",
+          "a": "3.5 cm x 4.5 cm aur file size 20 KB se 50 KB ke beech JPEG format me."
+        },
+        {
+          "q": "SSC GD age limit kaise check karein?",
+          "a": "Age Calculator me SSC GD preset chunein aur apni date of birth daal kar turant check karein."
+        },
+        {
+          "q": "Kya mobile se khinchi photo chalegi?",
+          "a": "Haan, bas background safed/halka aur light barabar honi chahiye. Tool me crop aur resize karke exact 20-50 KB ban jayegi."
+        }
+      ]
+    }
+  ]
+}
