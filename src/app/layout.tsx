@@ -13,6 +13,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
+  verification: { google: "bjPVLCTevDwpQe40NiccJS52nr90K0MnDphz7dqDZxY" },
   title: {
     default: "FormMitra - Sarkari Form Photo, Signature & PDF Tools (Free)",
     template: "%s | FormMitra",
